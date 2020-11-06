@@ -1,6 +1,6 @@
 Welcome to the ProjectMonsterTECG wiki!
 
-**Descripción del problema:**
+
 El programa consiste un videojuego de cartas, donde existen 30 cartas, de distintas categorías que tendrán atributos como: ataque, nombre, entre otros. Estas cartas serán utilizadas para atacar a su oponente  y ponerle bajar la vida hasta que esta sea cero y se muera. Las cartas pueden ser jugadas siempre y cuando tenga el valor de mana que vale la misma.
 
 
