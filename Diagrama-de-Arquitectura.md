@@ -1,1 +1,1 @@
-ugobn
+![Diagrama de arquitecturas](file:///C:/Users/RACHEL/Pictures/Diagrama%20de%20arquitectura.png)
